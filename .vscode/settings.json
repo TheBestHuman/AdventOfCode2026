@@ -1,0 +1,11 @@
+{
+  "chat.disableAIFeatures": true,
+  "github.copilot.enable": {
+    "*": false,
+    "python": false
+  },
+  "github.copilot.nextEditSuggestions.enabled": false,
+  "editor.inlineSuggest.enabled": false,
+  "files.autoSave": "afterDelay",
+  "files.autoSaveDelay": 1000
+}
